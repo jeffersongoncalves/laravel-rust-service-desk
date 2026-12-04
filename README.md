@@ -2,6 +2,10 @@
 
 # Laravel Rust Service Desk
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-service-desk?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-service-desk/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-service-desk/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-service-desk/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-service-desk?style=flat-square)](LICENSE.md)
+
 IT service desk for [Laravel for Rust](https://laravel.com/rust). It covers:
 
 - **Tickets** with reference numbers (`SD-00042`), status rules with operator authorization, priorities, assignment, watchers, tags and search.
