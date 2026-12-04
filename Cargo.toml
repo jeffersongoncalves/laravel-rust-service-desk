@@ -1,0 +1,17 @@
+[package]
+name = "laravel-rust-service-desk"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "IT service desk for Laravel for Rust: tickets, SLA policies with business hours, service catalog with approvals and knowledge base"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-service-desk"
+keywords = ["laravel", "service-desk", "itsm", "tickets", "sla"]
+
+[dependencies]
+laravel-rust = { version = "0.1.4", default-features = false, features = ["database"] }
+serde_json = "1"
+
+[dev-dependencies]
+laravel-rust = { version = "0.1.4", default-features = false, features = ["database-sqlite"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
