@@ -284,9 +284,10 @@ impl ServiceProvider for ServiceDeskServiceProvider {
     }
 
     fn register(&self, app: &mut Registrar) {
-        app.migrations()
-            .add(laravel::db::migrations!("database/migrations"));
+        app.migrations().add(migrations());
         app.commands().add::<CheckSlaBreachesCommand>();
         app.commands().add::<CloseStaleCommand>();
     }
 }
+
+laravel::db::migrations!(fn migrations = "database/migrations");
