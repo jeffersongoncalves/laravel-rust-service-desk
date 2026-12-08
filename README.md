@@ -28,7 +28,7 @@ Rust port of the core of [jeffersongoncalves/laravel-service-desk](https://githu
 
 ```toml
 [dependencies]
-laravel-rust-service-desk = { git = "https://github.com/jeffersongoncalves/laravel-rust-service-desk" }
+laravel-rust-service-desk = "0.2"
 ```
 
 ```rust
